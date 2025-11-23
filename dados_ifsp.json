@@ -1,0 +1,67 @@
+{
+    "campus": {
+        "nome": "São Paulo (Múltiplos Campi)",
+        "coordenador": "Elmisson"
+    },
+    "cursos": [
+        {
+            "nome": "Auxiliar de Serviços Diversos - Cubatão",
+            "tipo": "FIC",
+            "vagas": 80,
+            "duracao": "4 meses",
+            "inicio": "2025-09-01",
+            "termino": "2025-12-20",
+            "coordenador": "A definir"
+        },
+        {
+            "nome": "Técnico em Mecânica - S. J. dos Campos",
+            "tipo": "tecnico",
+            "vagas": 19,
+            "duracao": "21 meses",
+            "inicio": "2025-04-14",
+            "termino": "2026-12-31",
+            "coordenador": "A definir"
+        },
+        {
+            "nome": "Auxiliar de Serviços Diversos - S. J. dos Campos",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "3 meses",
+            "inicio": "2025-09-01",
+            "termino": "2025-12-12",
+            "coordenador": "A definir"
+        },
+        {
+            "nome": "Pintor Industrial - S. J. dos Campos",
+            "tipo": "FIC",
+            "vagas": 19,
+            "duracao": "4 meses",
+            "inicio": "2025-10-20",
+            "termino": "2026-02-20",
+            "coordenador": "A definir"
+        }
+    ],
+    "alunos": [
+        {"id": 1, "nome": "Aluno IFSP 1", "curso": "Auxiliar de Serviços Diversos - Cubatão", "bolsa": "R$ 660,00", "ingresso": "2025-09-01"},
+        {"id": 2, "nome": "Aluno IFSP 2", "curso": "Auxiliar de Serviços Diversos - Cubatão", "bolsa": "R$ 858,00", "ingresso": "2025-09-01"},
+        {"id": 81, "nome": "Aluno IFSP 81", "curso": "Auxiliar de Serviços Diversos - S. J. dos Campos", "bolsa": "R$ 660,00", "ingresso": "2025-09-01"},
+        {"id": 82, "nome": "Aluno IFSP 82", "curso": "Auxiliar de Serviços Diversos - S. J. dos Campos", "bolsa": "R$ 858,00", "ingresso": "2025-09-01"},
+        {"id": 146, "nome": "Aluno IFSP 146", "curso": "Técnico em Mecânica - S. J. dos Campos", "bolsa": "R$ 660,00", "ingresso": "2025-04-14"},
+        {"id": 147, "nome": "Aluno IFSP 147", "curso": "Técnico em Mecânica - S. J. dos Campos", "bolsa": "R$ 858,00", "ingresso": "2025-04-14"},
+        {"id": 200, "nome": "Aluno IFSP 200", "curso": "Pintor Industrial - S. J. dos Campos", "bolsa": "R$ 660,00", "ingresso": "2025-10-20"}
+    ],
+    "financeiro": {
+        "Investimento total": 2555743,
+        "Investimento permanente": 428676,
+        "Material de consumo": 29799,
+        "Bolsa permanência": 817968,
+        "Coordenação de cursos": 46800,
+        "Docentes": 244000
+    },
+    "equipes": [
+        {"nome": "Elmisson", "cargo": "Coordenador Geral", "email": "elmisson@ifsp.edu.br"},
+        {"nome": "Maicon Peres", "cargo": "Coordenador de Curso - Auxiliar de Serviços Diversos (Cubatão)", "email": "maicon.peres@ifsp.edu.br"},
+        {"nome": "Nelson Do Pãozinho", "cargo": "Coordenador de Curso - Técnico em Mecânica (S.J. dos Campos)", "email": "nelson.paozinho@ifsp.edu.br"},
+        {"nome": "Joana Mercedes", "cargo": "Coordenador de Curso - Auxiliar de Serviços Diversos (S.J. dos Campos)", "email": "joana.mercedes@ifsp.edu.br"}
+    ]
+}

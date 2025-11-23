@@ -1,0 +1,381 @@
+{
+    "campus": {
+        "nome": "Pernambuco (Múltiplos Campi)",
+        "coordenador": "James Radson da Silva Lima"
+    },
+    "cursos": [
+        {
+            "nome": "Almoxarife",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "3 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-10-17",
+            "coordenador": "A definir",
+            "campus_local": "Cabo de Santo Agostinho",
+            "edital": "042/2025"
+        },
+        {
+            "nome": "Técnico em Planejamento e Controle da Produção (Manhã)",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "12 meses",
+            "inicio": "2025-11-03",
+            "termino": "2026-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Cabo de Santo Agostinho",
+            "edital": "075/2025"
+        },
+        {
+            "nome": "Técnico em Planejamento e Controle da Produção (Noite)",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "12 meses",
+            "inicio": "2025-11-03",
+            "termino": "2026-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Cabo de Santo Agostinho",
+            "edital": "075/2025"
+        },
+        {
+            "nome": "Eletricista Industrial",
+            "tipo": "FIC",
+            "vagas": 27,
+            "duracao": "6 meses",
+            "inicio": "2025-07-28",
+            "termino": "2026-01-28",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Instrumentista (Noite)",
+            "tipo": "FIC",
+            "vagas": 28,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-28",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Instrumentista (Manhã)",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-28",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Mecânico Montador de Máquinas",
+            "tipo": "FIC",
+            "vagas": 33,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-28",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Soldador",
+            "tipo": "FIC",
+            "vagas": 33,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-28",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Ajudante de Tubulações (Manhã)",
+            "tipo": "FIC",
+            "vagas": 27,
+            "duracao": "4 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-01-15",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Ajudante de Tubulações (Tarde)",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "4 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-01-15",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Ajudante de Tubulações (Noite)",
+            "tipo": "FIC",
+            "vagas": 28,
+            "duracao": "4 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-01-15",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Ajudante de Elétrica",
+            "tipo": "FIC",
+            "vagas": 29,
+            "duracao": "4 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-01-15",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Ajudante de Instrumentação",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "4 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-01-15",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Montador de Andaimes (Noite)",
+            "tipo": "FIC",
+            "vagas": 29,
+            "duracao": "5 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-02-13",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Montador de Andaimes (Manhã)",
+            "tipo": "FIC",
+            "vagas": 26,
+            "duracao": "5 meses",
+            "inicio": "2025-09-15",
+            "termino": "2026-02-13",
+            "coordenador": "A definir",
+            "campus_local": "Caruaru",
+            "edital": "039/2025"
+        },
+        {
+            "nome": "Ajudante de Elétrica",
+            "tipo": "FIC",
+            "vagas": 34,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-21",
+            "coordenador": "A definir",
+            "campus_local": "Igarassu",
+            "edital": "037/2025"
+        },
+        {
+            "nome": "Almoxarife",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-21",
+            "coordenador": "A definir",
+            "campus_local": "Igarassu",
+            "edital": "037/2025"
+        },
+        {
+            "nome": "Técnico em Planejamento e Controle da Produção",
+            "tipo": "tecnico",
+            "vagas": 70,
+            "duracao": "12 meses",
+            "inicio": "2025-11-03",
+            "termino": "2026-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Igarassu",
+            "edital": "075/2025"
+        },
+        {
+            "nome": "Ajudante de Instrumentação",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "5 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-12-12",
+            "coordenador": "A definir",
+            "campus_local": "Ipojuca",
+            "edital": "038/2025"
+        },
+        {
+            "nome": "Montador de Andaimes",
+            "tipo": "FIC",
+            "vagas": 27,
+            "duracao": "6 meses",
+            "inicio": "2025-07-28",
+            "termino": "2026-01-13",
+            "coordenador": "A definir",
+            "campus_local": "Ipojuca",
+            "edital": "038/2025"
+        },
+        {
+            "nome": "Soldador",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "6 meses",
+            "inicio": "2025-07-28",
+            "termino": "2026-01-13",
+            "coordenador": "A definir",
+            "campus_local": "Ipojuca",
+            "edital": "038/2025"
+        },
+        {
+            "nome": "Caldeireiro (Manhã)",
+            "tipo": "FIC",
+            "vagas": 30,
+            "duracao": "10 meses",
+            "inicio": "2025-09-01",
+            "termino": "2026-07-15",
+            "coordenador": "A definir",
+            "campus_local": "Ipojuca",
+            "edital": "038/2025"
+        },
+        {
+            "nome": "Caldeireiro (Tarde)",
+            "tipo": "FIC",
+            "vagas": 27,
+            "duracao": "10 meses",
+            "inicio": "2025-09-01",
+            "termino": "2026-07-15",
+            "coordenador": "A definir",
+            "campus_local": "Ipojuca",
+            "edital": "038/2025"
+        },
+        {
+            "nome": "Inspetor de Elétrica",
+            "tipo": "FIC",
+            "vagas": 26,
+            "duracao": "10 meses",
+            "inicio": "2025-09-01",
+            "termino": "2026-07-15",
+            "coordenador": "A definir",
+            "campus_local": "Ipojuca",
+            "edital": "038/2025"
+        },
+        {
+            "nome": "Auxiliar de Serviços Diversos",
+            "tipo": "FIC",
+            "vagas": 59,
+            "duracao": "4 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-11-13",
+            "coordenador": "A definir",
+            "campus_local": "Jaboatão dos Guararapes",
+            "edital": "040/2025"
+        },
+        {
+            "nome": "Técnico em Segurança do Trabalho (Manhã)",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "24 meses",
+            "inicio": "2025-11-03",
+            "termino": "2027-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Jaboatão dos Guararapes",
+            "edital": "077/2025"
+        },
+        {
+            "nome": "Técnico em Segurança do Trabalho (Tarde)",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "24 meses",
+            "inicio": "2025-11-03",
+            "termino": "2027-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Jaboatão dos Guararapes",
+            "edital": "077/2025"
+        },
+        {
+            "nome": "Técnico em Planejamento e Controle da Produção (Manhã)",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "24 meses",
+            "inicio": "2025-11-03",
+            "termino": "2027-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Jaboatão dos Guararapes",
+            "edital": "077/2025"
+        },
+        {
+            "nome": "Técnico em Planejamento e Controle da Produção (Tarde)",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "24 meses",
+            "inicio": "2025-11-03",
+            "termino": "2027-11-03",
+            "coordenador": "A definir",
+            "campus_local": "Jaboatão dos Guararapes",
+            "edital": "077/2025"
+        },
+        {
+            "nome": "Auxiliar de Serviços Diversos",
+            "tipo": "FIC",
+            "vagas": 60,
+            "duracao": "4 meses",
+            "inicio": "2025-11-17",
+            "termino": "2026-03-17",
+            "coordenador": "A definir",
+            "campus_local": "Jaboatão dos Guararapes",
+            "edital": "088/2025"
+        },
+        {
+            "nome": "Ajudante de Mecânica Dinâmica",
+            "tipo": "FIC",
+            "vagas": 31,
+            "duracao": "5 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-12-11",
+            "coordenador": "A definir",
+            "campus_local": "Recife",
+            "edital": "041/2025"
+        },
+        {
+            "nome": "Eletricista Industrial",
+            "tipo": "FIC",
+            "vagas": 31,
+            "duracao": "5 meses",
+            "inicio": "2025-07-28",
+            "termino": "2025-12-11",
+            "coordenador": "A definir",
+            "campus_local": "Recife",
+            "edital": "041/2025"
+        },
+        {
+            "nome": "Eletricista Industrial - Turma 1",
+            "tipo": "FIC",
+            "vagas": 32,
+            "duracao": "6 meses",
+            "inicio": "2025-11-17",
+            "termino": "2026-05-15",
+            "coordenador": "A definir",
+            "campus_local": "Recife",
+            "edital": "087/2025"
+        }
+    ],
+    "alunos": [],
+    "financeiro": {
+        "Investimento total": 2100000,
+        "Bolsas": 1260000,
+        "Infraestrutura e Equipamentos": 630000,
+        "Material de Consumo": 210000
+    },
+    "equipes": [
+        {"nome": "James Radson da Silva Lima", "cargo": "Coordenador Geral", "email": "james.lima@ifpe.edu.br"}
+    ]
+}

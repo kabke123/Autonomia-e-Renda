@@ -1,0 +1,64 @@
+{
+    "campus": {
+        "nome": "Minas Gerais",
+        "coordenador": "Marie Luce Tavares"
+    },
+    "cursos": [
+        {
+            "nome": "Técnico em Mecânica",
+            "tipo": "tecnico",
+            "vagas": 30,
+            "duracao": "24 meses",
+            "inicio": "2025-05-05",
+            "termino": "2027-04-30",
+            "coordenador": "A definir",
+            "campus_local": "Betim",
+            "edital": "023/2025"
+        },
+        {
+            "nome": "Auxiliar de Serviços Diversos",
+            "tipo": "FIC",
+            "vagas": 35,
+            "duracao": "3 meses",
+            "inicio": "2025-09-08",
+            "termino": "2025-12-17",
+            "coordenador": "A definir",
+            "campus_local": "Santa Luzia",
+            "edital": "045/2025"
+        },
+        {
+            "nome": "Montador de Andaimes",
+            "tipo": "FIC",
+            "vagas": 35,
+            "duracao": "5 meses",
+            "inicio": "2025-10-20",
+            "termino": "2026-03-22",
+            "coordenador": "A definir",
+            "campus_local": "Ribeirão das Neves",
+            "edital": "036 e 074/2025"
+        }
+    ],
+    "alunos": [],
+    "financeiro": {
+        "Investimento total": 13383064,
+        "Receita de Projetos": 3216259,
+        "Diárias, Transporte e Alimentação": 56000,
+        "Serviços Terceiros PJ": 128000,
+        "Auxílio aos Estudantes": 3330822,
+        "Equipe IF Local (Custo Curso)": 967200,
+        "Coordenação de Curso": 251550,
+        "Docentes (Custo Curso)": 903840,
+        "Material de Consumo": 808420.68,
+        "Visita Técnica (Custo Curso)": 218000,
+        "Ressarcimento Despesas Obrigatórias": 91296,
+        "Materiais de Comunicação": 100450,
+        "Material Permanente e Equipamentos": 3311226.32
+    },
+    "equipes": [
+        {
+            "nome": "Marie Luce Tavares",
+            "cargo": "Coordenador Geral",
+            "email": "marie.tavares@ifmg.edu.br"
+        }
+    ]
+}
